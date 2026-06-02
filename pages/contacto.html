@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TechStore - Contacto. Escribinos para cualquier consulta sobre productos y envíos." />
+  <title>TechStore | Contacto</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+
+  <header>
+    <div class="header-contenido">
+      <h1>Tech<span>Store</span></h1>
+      <p class="subtitulo">Estamos para ayudarte</p>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="tienda.html">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="nosotros.html">Sobre nosotros</a></li>
+        <li><a href="login.html">Ayuda</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+
+
+    <section id="contacto">
+      <div class="seccion-titulo">
+        <h2>Contacto</h2>
+        <p>¿Tenés alguna consulta? ¡Escribinos y te respondemos rápido!</p>
+      </div>
+
+      <div class="contenedor-formulario">
+        <form action="https://formspree.io/f/xvzlqnjg" method="POST">
+
+          <div class="grupo-campo">
+            <label for="nombre">Nombre completo</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Ej: Juan Pérez"
+              required />
+          </div>
+
+          <div class="grupo-campo">
+            <label for="email">Correo electrónico</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Ej: juan@email.com"
+              required />
+          </div>
+
+          <div class="grupo-campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              placeholder="Escribí tu consulta acá..."
+              required></textarea>
+          </div>
+
+          <button type="submit" class="btn-enviar">Enviar mensaje</button>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer>
+    <div class="social-links">
+      <a href="https://wa.me/tunumeroy" target="_blank" class="social-icon whatsapp" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="https://instagram.com/tuusuario" target="_blank" class="social-icon instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+    <p>&copy; 2024 <strong>TechStore</strong> · Todos los derechos reservados</p>
+    <p>Hecho con ❤️ · <a href="../index.html">Volver al inicio</a></p>
+  </footer>
+
+</body>
+</html>
